@@ -60,7 +60,7 @@ The **Global Order Management System market** was valued at **~$2.8B in 2023** a
 
 ## Open-Source GitHub Projects 🌟
 
-| Repository | Stars | Description |
+| Repository | GitHub_Stars | Description |
 |------------|-------|-------------|
 | **[medusajs/medusa](https://github.com/medusajs/medusa)** | [![GitHub Repo stars](https://img.shields.io/github/stars/medusajs/medusa?style=social)](https://github.com/medusajs/medusa/stargazers) | The world's most flexible commerce platform for agents and developers. Headless commerce engine with order management, multi-region, subscriptions, and extensive plugin architecture. |
 | **[frappe/erpnext](https://github.com/frappe/erpnext)** | [![GitHub Repo stars](https://img.shields.io/github/stars/frappe/erpnext?style=social)](https://github.com/frappe/erpnext/stargazers) | Free and Open Source Enterprise Resource Planning (ERP). Complete order management, inventory, manufacturing, CRM, HR, and accounting in one platform. |
