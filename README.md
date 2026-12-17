@@ -30,6 +30,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 - [Open-Source GitHub Projects](#open-source-github-projects)
 - [How to Contribute](#how-to-contribute)
 - [Disclaimer](#disclaimer)
+- [Support](#support-)
 - [Star History](#star-history)
 
 ---
@@ -106,6 +107,20 @@ Let's be honest about the gap between open-source commerce backends and enterpri
 
 ---
 
+## Support ☕
+
+If you find this curated list helpful, please consider supporting it:
+
+- ⭐ **Star** this repository to show your appreciation
+- 🍴 **Fork** it to create your own customized list
+- 📢 **Share** it with colleagues and peers in the ecommerce/operations community
+- ☕ **Buy me a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007) — every contribution helps maintain and expand this resource
+
+Thank you for your support! 🙏
+
+---
+
 ## Star History 📈
 
-[![Star History Chart](https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Order-Management-System-OMS&type=Date)](https://star-history.com/#ishandutta2007/Awesome-Order-Management-System-OMS&Date)
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Order-Management-System-OMS&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Order-Management-System-OMS&type=date&legend=top-left)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Order-Management-System-OMS&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Order-Management-System-OMS&type=date&legend=top-left)
